@@ -10,7 +10,7 @@
 
   **AI Thought Leader · Engineer · Computer Scientist**
 
-  - CEO @ [Octopod AI](https://octopodai.app/)
+  - CEO @ [Octonote AI](https://octonote.ai/)
   - Ex-CTO of [Fulloop AI](https://www.fulloop.ai)
   - MS Computer Software Engineering, San José State University
   - Currently shipping at eBay
