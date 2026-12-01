@@ -6,6 +6,18 @@
 
   ---
 
+  ## Payal Fofadiya
+
+  **AI Founder · Engineering Leader · Speaker**
+
+  - Engineering Manager, Agent Platform @ LinkedIn
+  - Founder & CEO of [Fulloop AI](https://www.fulloop.ai)
+  - Previously Staff Engineer @ Snap · EM @ Uber · SWE @ Meta
+
+  🌐 **[fofadiya.com](https://fofadiya.com)** · 📝 [Substack](https://substack.com/@pfofadiya/posts) · 💼 [LinkedIn](https://www.linkedin.com/in/payalfofadiya) · 🐦 [@payalfofadiya](https://x.com/payalfofadiya)
+
+  ---
+  
   ## Sunil Tiwari
 
   **AI Thought Leader · Engineer · Computer Scientist**
@@ -19,17 +31,6 @@
 
   ---
 
-  ## Payal Fofadiya
-
-  **AI Founder · Engineering Leader · Speaker**
-
-  - Engineering Manager, Agent Platform @ LinkedIn
-  - Founder & CEO of [Fulloop AI](https://www.fulloop.ai)
-  - Previously Staff Engineer @ Snap · EM @ Uber · SWE @ Meta
-
-  🌐 **[fofadiya.com](https://fofadiya.com)** · 📝 [Substack](https://substack.com/@pfofadiya/posts) · 💼 [LinkedIn](https://www.linkedin.com/in/payalfofadiya) · 🐦 [@payalfofadiya](https://x.com/payalfofadiya)
-
-  ---
 
   ## 🤝 What we work on together
 
